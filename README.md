@@ -6,25 +6,19 @@
 
 <a href="https://www.kw-aigc.cn/demos"><img src="./assets/projects.svg" width="253" alt="项目作品 · 全部项目"></a>
 
-<a href="https://github.com/KevinYoung-Kw/scau-wushan"><img align="right" width="16%" alt="游历五山 · 源码" src="./assets/wushan.webp"></a><picture><source media="(max-width: 566px)" srcset="./assets/figure1.svg"><img align="left" src="./assets/row1.svg" alt="01"></picture>
-
-### [游历五山](https://github.com/KevinYoung-Kw/scau-wushan)
+### <picture><source media="(max-width: 566px)" srcset="./assets/figure1.svg"><img align="left" src="./assets/row1.svg" alt="01"></picture><a href="https://github.com/KevinYoung-Kw/scau-wushan"><img align="right" width="16%" alt="" src="./assets/wushan.webp">游历五山</a>
 
 骑「小蓝」穿过华农牌坊，沿紫荆花道去六一运动场，和朋友联机踢球。 <sub><a href="https://kevinyoung-kw.github.io/scau-wushan/play.html#campus.gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/open-wushan-dark.svg"><img src="./assets/open-wushan.svg" height="24" alt="进入游戏"></picture></a></sub>
 
 ---
 
-<a href="https://github.com/KevinYoung-Kw/vibe-resume-skill"><img align="right" width="16%" alt="Vibe Resume Skill · 源码" src="./assets/resume.webp"></a><picture><source media="(max-width: 566px)" srcset="./assets/figure2.svg"><img align="left" src="./assets/row2.svg" alt="02"></picture>
-
-### [Vibe Resume Skill](https://github.com/KevinYoung-Kw/vibe-resume-skill)
+### <picture><source media="(max-width: 566px)" srcset="./assets/figure2.svg"><img align="left" src="./assets/row2.svg" alt="02"></picture><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill"><img align="right" width="16%" alt="" src="./assets/resume.webp">Vibe Resume Skill</a>
 
 用 AI 做一页简历。12 套版式，支持导出网页和 PDF。 <sub><a href="https://github.com/KevinYoung-Kw/vibe-resume-skill/tree/main/assets/previews"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/open-resume-dark.svg"><img src="./assets/open-resume.svg" height="24" alt="浏览版式"></picture></a></sub>
 
 ---
 
-<a href="https://github.com/KevinYoung-Kw/robust-llm-wiki"><img align="right" width="16%" alt="Robust LLM-Wiki · 源码" src="./assets/wiki.webp"></a><picture><source media="(max-width: 566px)" srcset="./assets/figure3.svg"><img align="left" src="./assets/row3.svg" alt="03"></picture>
-
-### [Robust LLM-Wiki](https://github.com/KevinYoung-Kw/robust-llm-wiki)
+### <picture><source media="(max-width: 566px)" srcset="./assets/figure3.svg"><img align="left" src="./assets/row3.svg" alt="03"></picture><a href="https://github.com/KevinYoung-Kw/robust-llm-wiki"><img align="right" width="16%" alt="" src="./assets/wiki.webp">Robust LLM-Wiki</a>
 
 让 AI 维护知识库时标明来源、检查双向链接、记录改动。 <sub><a href="https://github.com/KevinYoung-Kw/robust-llm-wiki/blob/main/README.zh-CN.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/open-wiki-dark.svg"><img src="./assets/open-wiki.svg" height="24" alt="中文文档"></picture></a></sub>
 
