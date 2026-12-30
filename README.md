@@ -1,97 +1,29 @@
-<p align="center">
-  <img src="./assets/experience-cover.webp" alt="水的离子积 banner" width="100%" />
-</p>
+<a href="https://www.kw-aigc.cn/"><img src="./assets/workshop.svg" width="100%" alt="KW-AIGC · 水的离子积的月球工作室"></a>
 
-<div align="center">
+## 水的离子积 · Kevin
 
-# 水的离子积 / Kevin
+前金山 AI 产品经理，公众号「水的实践说」主理人。现在独立开发小游戏和 AI 工具，也做企业培训。
 
-### Building in AI Era
+I build browser games and AI tools. [Portfolio ↗](https://www.kw-aigc.cn/en/demos)
 
-AI 产品实践者 · 自媒体博主 · 持续构建者  
-AI product practitioner · content creator · builder
+[官网](https://www.kw-aigc.cn/) · [作品](https://www.kw-aigc.cn/demos) · [文章](https://www.kw-aigc.cn/articles) · [小红书](https://www.xiaohongshu.com/user/profile/642c383e000000001001e9e4) · [商务合作](https://www.kw-aigc.cn/media)
 
-<p>
-  <a href="https://www.kw-aigc.cn"><img src="./assets/kw-icon.svg" width="14" alt="KW" /> 个人网站</a> ·
-  <a href="https://mp.weixin.qq.com/s/7ME2FZdOVlEmVxlGE1NqsQ"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/wechat.svg" width="14" alt="WeChat" /> 公众号</a> ·
-  <a href="https://www.xiaohongshu.com/user/profile/642c383e000000001001e9e4"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/xiaohongshu.svg" width="14" alt="Xiaohongshu" /> 小红书</a>
-</p>
+### 开源项目
 
-<p>
-  <img src="https://img.shields.io/badge/AI%20Products-111111?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agent%20Workflow-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-</p>
+**[游历五山](https://github.com/KevinYoung-Kw/scau-wushan)**　[进入游戏 ↗](https://kevinyoung-kw.github.io/scau-wushan/play.html#campus.gate)  
+我把华南农业大学做成了 3D 网页游戏。骑「小蓝」穿过牌坊，约朋友去六一运动场踢球。校园模型和引擎都已开源。
 
-</div>
+**[Vibe Resume Skill](https://github.com/KevinYoung-Kw/vibe-resume-skill)**　[看 12 套版式 ↗](https://github.com/KevinYoung-Kw/vibe-resume-skill/tree/main/assets/previews)  
+把经历和目标岗位发给 AI，选一套喜欢的版式，导出 HTML 和 PDF 简历。
 
-## 关于我 / About
+**[Robust LLM-Wiki](https://github.com/KevinYoung-Kw/robust-llm-wiki)**　[中文文档 ↗](https://github.com/KevinYoung-Kw/robust-llm-wiki/blob/main/README.zh-CN.md)  
+从两个知识库里整理出的维护规则，帮 AI 标明来源、检查双向链接、记录改动。
 
-我关注 AI 产品、Agent workflow、自动化工具链与个人知识系统，持续把实践沉淀为可复用的方法、原型与内容。  
-I focus on AI products, agent workflows, automation toolchains, and personal knowledge systems—turning practice into reusable methods, prototypes, and content.
+### 网页小游戏
 
-## Focus
+[狂点草方块](https://www.kw-aigc.cn/projects/mc-clicker-2/) · [Apple 模拟器](https://www.kw-aigc.cn/projects/apple-simulator/) · [山姆模拟器](https://www.kw-aigc.cn/projects/sam-simulator/)
 
-- AI 产品方法与原型设计 / AI product thinking & prototyping
-- Agent workflow / OpenClaw / automation
-- Obsidian / LLM Wiki / personal knowledge systems
-- 内容写作与实践复盘 / writing from hands-on practice
+---
 
-## 当前关注 / Current Focus
+[hi@kw-aigc.cn](mailto:hi@kw-aigc.cn) · 微信 `kwaigc`
 
-- AI-native 产品体验
-- Agent + Human 协作模式
-- 自动化工作流
-- 个人知识系统与内容生产系统
-- creator-led product mindset
-
-## 内容与写作 / Writing
-
-我持续分享 AI 产品深度测评、自动化实践、Agent 工作流，以及个人系统搭建。  
-I write about AI product reviews, automation practice, agent workflows, and personal systems.
-
-## 技术栈 / Tech Stack
-
-### Product & AI
-![AI Product Design](https://img.shields.io/badge/AI%20Product%20Design-111111?style=flat-square&logo=openai&logoColor=white)
-![Workflow Design](https://img.shields.io/badge/Workflow%20Design-6B4F3A?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8A6B52?style=flat-square)
-![AI Evaluation](https://img.shields.io/badge/AI%20Evaluation-B59A7A?style=flat-square)
-
-### Engineering
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![API Integration](https://img.shields.io/badge/API%20Integration-6B7280?style=flat-square)
-![CLI Tools](https://img.shields.io/badge/CLI%20Tools-374151?style=flat-square)
-
-### Automation & Knowledge
-![Agent Workflow](https://img.shields.io/badge/Agent%20Workflow-6B4F3A?style=flat-square)
-![OpenClaw](https://img.shields.io/badge/OpenClaw-8A6B52?style=flat-square)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![LLM Wiki](https://img.shields.io/badge/LLM%20Wiki-B59A7A?style=flat-square)
-
-### Building Style
-![Rapid Prototyping](https://img.shields.io/badge/Rapid%20Prototyping-8B5E3C?style=flat-square)
-![Solo-building](https://img.shields.io/badge/Solo--building-6F4E37?style=flat-square)
-![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-A67C52?style=flat-square)
-
-## GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=KevinYoung-Kw&show_icons=true&hide_border=true&rank_icon=github&locale=cn&bg_color=00000000&title_color=6B4F3A&text_color=8A6B52&icon_color=A67C52" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevinYoung-Kw&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=6B4F3A&text_color=8A6B52" />
-</div>
-
-## Contact
-
-- Email: `hi@kw-aigc.cn`
-- WeChat: `kwaigc`
-
-> 把工具跑进工作流，把实践沉淀成系统。  
-> Turn tools into workflows, and turn practice into systems.
