@@ -4,7 +4,7 @@
 
 [关于我](https://www.kw-aigc.cn/about-me) [我的文章](https://www.kw-aigc.cn/articles) [小红书](https://www.xiaohongshu.com/user/profile/642c383e000000001001e9e4) [商务合作](https://www.kw-aigc.cn/media)
 
-<a href="https://www.kw-aigc.cn/demos"><img src="./assets/projects.svg" width="253" alt="项目作品 · 全部项目"></a>
+<a href="https://www.kw-aigc.cn/demos"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects-still.svg"><img src="./assets/projects.svg" width="253" alt="项目作品 · 全部项目"></picture></a>
 
 ### <picture><source media="(max-width: 566px)" srcset="./assets/figure1.svg"><img align="left" src="./assets/row1.svg" alt="01"></picture><a href="https://github.com/KevinYoung-Kw/scau-wushan"><img align="right" width="16%" alt="" src="./assets/wushan.webp">游历五山</a>
 
